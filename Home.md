@@ -2,11 +2,13 @@
 ### Sato 
 
 Sato es un robot basado en arduino con propositos educativos programable a travez de mBlock.
+
 <p align="center">
+  <img src="https://raw.githubusercontent.com/debstudio/Sato/master/doc/img/Sato1.png">
+</p>
+
 
 ![Sato](https://raw.githubusercontent.com/debstudio/Sato/master/doc/img/Sato1.png)
-
-</p>
 
 ### mBlock
 
