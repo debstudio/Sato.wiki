@@ -1,6 +1,6 @@
 [Inicio](https://github.com/debstudio/Sato/wiki)
 
-[Instalación Online](https://github.com/debstudio/Sato/wiki/Instalaci%C3%B3n-de-la-extensi%C3%B3n)
+[Instalación Online](https://github.com/debstudio/Sato/wiki/Instalaci%C3%B3n-Online)
 
 [Instalación Offline](https://github.com/debstudio/Sato/wiki/Instalaci%C3%B3n-Offline)
 
