@@ -2,7 +2,7 @@
 ### Sato 
 
 Sato es un robot basado en arduino con propositos educativos programable a travez de mBlock.
-
+![https://raw.githubusercontent.com/debstudio/Sato/prueba/doc/img/Sato1.png](Sato)
 ### mBlock
 
 [mBlock](https://www.mblock.cc/)  es un entorno gráfico de programación basado en el editor Scratch 2.0 para que escuelas y centros de formación pueda introducir la robótica de forma sencilla y enseñar a programar robots basados en Arduino.
