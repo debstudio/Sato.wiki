@@ -1,7 +1,7 @@
 # Sato extensión mBlock
 ### Sato 
 
-Sato es un robot basado en arduino con propositos educativos programable a travez de mBlock.
+[Sato] es un robot basado en Arduino, con propósito educativo, programable a través de mBlock. 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/debstudio/Sato/master/doc/img/Sato1.png">
@@ -17,8 +17,8 @@ Sato es un robot basado en arduino con propositos educativos programable a trave
 
 ### Sato y mBlock
 
- Este repositorio contiene las extensiones necesarias para agregar a mBlock bloques específicos de **Sato**. Es posible agregar estos bloques a la versión 3 y 5 de mBlock.
- El código de las extensiones se encuentra disponible como software libre.
+Este repositorio contiene los archivos necesarios para agregar a Sato como un dispositivo de mBlock con funciones específicas para la configuración del robot.
+
 <p align="center">
   <img src="https://github.com/debstudio/Sato/blob/master/doc/img/Sato-mBlock.png">
 </p>
