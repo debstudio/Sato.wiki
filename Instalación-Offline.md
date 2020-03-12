@@ -3,4 +3,4 @@
 3. Ejecute mBlock y arrastre el archivo sato.mext sobre el IDE.
 4. mBlock nos avisará que el nuevo dispositivo está instalado.
 
-![Offline](https://raw.githubusercontent.com/debstudio/Sato/prueba/doc/img/Instalar Offline.png)
+![Offline](https://github.com/debstudio/Sato/blob/master/doc/img/Instalar%20Offline.gif)
