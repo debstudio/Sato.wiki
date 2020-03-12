@@ -9,7 +9,7 @@
 
 ![Paso 3](https://raw.githubusercontent.com/debstudio/Sato/master/doc/img/Instalar%202.gif)
 
-4. Busque la extensión "Sato" y haga clic en "Nuevo Dispositivo". (Es posible que deba esperar a la actualización de los dispositivos soportados.) En caso de no poseer una conexión a internet, es posible descargar la extensión he instalarla en modo offline. Ese procedimiento se describe más adelante.
+4. Busque la extensión "Sato" y haga clic en "Nuevo Dispositivo". Dependiendo la velocidad de su conexión es posible que deba esperar que mBlock descargue la lista completa de los dispositivos soportados.
 
 ![Paso 4](https://raw.githubusercontent.com/debstudio/Sato/master/doc/img/Instalar%203.gif)
 
