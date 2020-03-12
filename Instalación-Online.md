@@ -1,8 +1,7 @@
 
-### Instalación 🔧
 1. Descargue el software [mBlock 5](https://www.mblock.cc/en-us/download/) desde su página oficial.
 
-2. Ejecute la aplicación. (Puede cambiar el idioma en la parte superior izquierda de de la pantalla a español).
+2. Ejecute la aplicación. Cambie el idioma en la parte superior izquierda de la pantalla a español.
 
 ![Paso 2](https://raw.githubusercontent.com/debstudio/Sato/master/doc/img/Instalar%201.gif)
 
